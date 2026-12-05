@@ -82,7 +82,7 @@ if [[ -d "$folder" ]]; then
 
             fi
     done
-# else
-#     echo "Error: Folder '$folder' does not exist." >&2
-#     exit 1
+else
+    echo "Error: Folder '$folder' does not exist." >&2
+    exit 1
 fi
