@@ -28,20 +28,29 @@ A bunch of disorganized files in a folder can make it difficult to find what you
 
 ## 📂 Categories
 
-Category Extensions
 Images
 
-- jpg, jpeg, png, gif, webp
+jpg, jpeg, png, gif, webp
+
 Documents
-- pdf, doc, docx, txt, xlsx, pptx
+
+pdf, doc, docx, txt, xlsx, pptx
+
 Audio
-- mp3, wav, m4a
+
+mp3, wav, m4a
+
 Video
-- mp4, mkv, mov
+
+mp4, mkv, mov
+
 Archives
-- zip, rar, tar, gz
+
+zip, rar, tar, gz
+
 Other
-- Files with no extension or any other extension
+
+Files with no extension or any other extension
 
 ## ⚙ Installation & Setup
 
@@ -54,11 +63,12 @@ Use code with caution.
 
 ## 🚀 Usage
 
-bash
+```bash
 ./organise.sh [folder]
 Use code with caution.
 • Run ./organise.sh with no arguments to organise the current directory.
 • Run ./organise.sh /path/to/folder to organise a specific directory.
+```
 
 ## 📋 Example Output
 
@@ -83,18 +93,25 @@ Use code with caution.
 ## 🧠 Challenges Faced
 
 • Sorting files by case-insensitive categories and grouping no-extension files under Other
+
 • Splitting filenames and extensions properly so collisions rename to photo(1).jpg instead of overwriting
+
 • Building and testing the script step by step and knowing where each block fits
+
 • Fixing ShellCheck and Markdown linter warnings
 
 ## 📚 What I Learned
 
 • Reading project briefs carefully to match exact folder names and exit codes
-• Using case statements and Bash parameter expansion (${name%.*} and ${name##*.})
+
+• Using case statements and Bash parameter expansion
+
 • Testing edge cases like file collisions, spaces in filenames, and missing folders
 
 ## Author
 
 Nyap Becky Beri
+
 [beribecky8@gmail.com]
+
 Junior DEveloper
