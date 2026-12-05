@@ -9,6 +9,7 @@ fi
 if [[ -d "$folder" ]]; then
     abs_folder=$(cd "$folder" && pwd)
     echo "Organising $abs_folder "
+    files_moved_count=0
 
     #sorting items directly inside the folder.
     for file in "$folder"/*; do
@@ -87,8 +88,10 @@ if [[ -d "$folder" ]]; then
             # Increment final summary counter
             ((files_moved_count++))
 
-            fi
+        fi
     done
+
+    echo "Done: $files_moved_count files moved"
 else
     echo "Error: Folder '$folder' does not exist." >&2
     exit 1
