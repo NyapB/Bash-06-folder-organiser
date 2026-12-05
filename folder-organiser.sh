@@ -32,21 +32,24 @@ if [[ -d "$folder" ]]; then
                 #determine the category based on the extensions
                 case "$extension" in
                     jpg|jpeg|png|gif|webp)
-                    category="images"
+                        category="Images"
                         ;;
                     pdf|doc|docx|txt|xlsx|pptx)
                         category="Documents"
-                            ;;
-                    mp3|mkv|mov)
-                        category="video"
-                            ;;
+                        ;;
+                    mp3|wav|m4a)
+                        category="Audio"
+                        ;;
+                    mp4|mkv|mov)
+                        category="Video"
+                        ;;
                     zip|rar|tar|gz)
                         category="Archives"
-                            ;;
+                        ;;
                     *)
-                       category="other"
-                            ;;
-                    esac 
+                        category="Other"
+                        ;;
+                esac
                 
                 fi
 
