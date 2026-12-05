@@ -54,18 +54,22 @@ if [[ -d "$folder" ]]; then
                 fi
 
                 # Display the filename and its category
-                echo "$filename -> $category"
-                #create target directory if it doesn't exist
                 target_dir="$folder/$category"
                 mkdir -p "$target_dir"
 
                 target_file="$target_dir/$filename"
-            counter=1
+                counter=1
+                raw_ext="${filename##*.}"
+                base_name="${filename%.*}"
 
-            while [ -f "$target_file" ]; do
-                target_file="$target_dir/${filename}(${counter})${extension}"
-                ((counter++))
-            done
+                while [[ -f "$target_file" ]]; do
+                    if [[ "$filename" == "$raw_ext" ]]; then
+                        target_file="$target_dir/${filename}(${counter})"
+                    else
+                        target_file="$target_dir/${base_name}(${counter}).${raw_ext}"
+                    fi
+                    ((counter++))
+                done
 
             # Extract the final destination filename for logging
             final_filename="${target_file##*/}"
