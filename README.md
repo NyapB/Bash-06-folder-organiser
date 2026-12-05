@@ -30,11 +30,11 @@ A bunch of disorganized files in a folder can make it difficult to find what you
 
 Images
 
-jpg, jpeg, png, gif, webp
+jpg, JPEG, PNG, GIF, webp
 
 Documents
 
-pdf, doc, docx, txt, xlsx, pptx
+PDF, doc, docx, txt, xlsx, pptx
 
 Audio
 
